@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=CatyOS Notepad
+GenericName=Text Editor
+Comment=A lightweight desktop text editor for CatyOS Linux
+Exec=python /usr/lib/catyos-notepad/main.py
+TryExec=python
+Terminal=false
+Categories=Utility;TextEditor;
+StartupNotify=true
